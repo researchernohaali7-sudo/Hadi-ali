@@ -1,0 +1,13 @@
+name = "athar"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "public"
+
+# اربط قاعدة البيانات: استبدل database_id بالمعرّف الذي يظهر بعد إنشاء القاعدة
+[[d1_databases]]
+binding = "DB"
+database_name = "athar-db"
+database_id = "00000000-0000-0000-0000-000000000000"
+
+# اختياري: اجعل كل رسالة جديدة «قيد المراجعة» حتى تعتمدها من لوحة /admin.html
+# [vars]
+# MODERATE_MESSAGES = "true"

@@ -1,0 +1,15 @@
+{
+  "name": "athar-arabic-language-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "أثَر | عالم اللغة العربية — موقع تفاعلي على Cloudflare Pages + D1",
+  "scripts": {
+    "dev": "wrangler pages dev public --port 8788",
+    "db:local": "wrangler d1 execute athar-db --local --file=./schema.sql",
+    "db:remote": "wrangler d1 execute athar-db --remote --file=./schema.sql",
+    "deploy": "wrangler pages deploy public --project-name=athar"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
